@@ -82,6 +82,10 @@ cd turkish-sentiment-analysis
 ```bash
 pip install -r requirements.txt
 ```
+## 🤖 Model
+
+Model Hugging Face'de barındırılmaktadır:
+👉 https://huggingface.co/orlgulendam/turkce-sentiment-bertturk
 
 ### 3. Modeli indir veya eğit
 
